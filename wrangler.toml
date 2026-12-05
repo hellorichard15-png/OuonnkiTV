@@ -1,0 +1,3 @@
+name = "ouonnkitv"
+main = "dist/index.js" # 或者是你的後端編譯後進入點路徑
+compatibility_date = "2026-12-04"
